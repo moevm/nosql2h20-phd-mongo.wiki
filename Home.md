@@ -1,1 +1,1 @@
-Ссылка на макет: https://hkar.ru/13wqS
+Ссылка на макет: https://hkar.ru/13wrr
