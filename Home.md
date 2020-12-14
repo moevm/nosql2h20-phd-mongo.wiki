@@ -1,1 +1,1 @@
-![](https://ibb.co/N3Zj9Ts)
+Ссылка на макет: https://hkar.ru/13wqS
